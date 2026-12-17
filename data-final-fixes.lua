@@ -43,9 +43,9 @@ if (mods['linox']) then
     }
 end
 
--- if (mods['calciner'] and mods['pelagos']) then
---     table.insert(data.raw["recipe"]["calciner"].ingredients, { type = "item", name = "coconut-sealant", amount = 20 })
--- end
+if (mods['calciner'] and mods['pelagos']) then
+    table.insert(data.raw.recipe["calciner-recycling"].results, {type = "item", name = "coconut-sealant", amount = 5 })
+end
 
 if (mods['skewer_shattered_planet']) then
     data.raw["space-connection"]["solar-system-edge-shattered-planet"].length = 200000
